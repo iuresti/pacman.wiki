@@ -1,1 +1,3 @@
-Welcome to the pacman wiki!
+Welcome to the pacman wiki! 
+
+[Pacman](Pacman)
